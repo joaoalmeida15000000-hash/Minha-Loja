@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Férias de Papel: +3.000 atividades para imprimir nas férias</title>
+<meta name="description" content="Atividades infantis em PDF para imprimir, de 4 a 9 anos. Preto e branco, com gabarito. Chega no seu e-mail logo após a compra.">
+<meta name="theme-color" content="#FFD23F">
+<!-- PIXEL_META_AQUI -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<script>
+/* ====== TROQUE AQUI: PREÇOS E LINKS ====== */
+const PRECOS = { basico: 15.90, completo: 22.90, bumpColorir: 9.90, bumpRecortar: 9.90 };
+const LINKS  = { basico: "#CHECKOUT_CAKTO_BASICO", completo: "#CHECKOUT_CAKTO_COMPLETO" };
+</script>
+<style>
+:root{
+  --preco-basico:"15,90"; --preco-completo:"22,90"; /* referência; o valor real vem do objeto PRECOS */
+  --amarelo:#FFD23F; --vermelho:#EB2D2D; --preto:#141414; --branco:#fff; --azul:#286EDC; --verde:#1EAA5A;
+  --sombra:5px 5px 0 var(--preto);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--preto);background:var(--branco);line-height:1.5;font-size:16px}
+img{max-width:100%;display:block}
+h1,h2,h3,.anton{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.5px;line-height:1.05;text-transform:uppercase}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+section{padding:46px 0;position:relative}
+h2{font-size:34px;margin-bottom:14px}
+h2 em{font-style:normal;color:var(--vermelho)}
+.sub{font-size:16px;margin-bottom:22px}
+.raios{background:var(--amarelo) repeating-conic-gradient(from 0deg at 50% 30%,#ffd23f 0deg 10deg,#ffe27a 10deg 20deg)}
+.listras{background:repeating-linear-gradient(-45deg,var(--preto) 0 14px,#232323 14px 28px);color:var(--branco)}
+.etiqueta{display:inline-block;background:var(--vermelho);color:var(--branco);font-weight:800;font-size:13px;padding:5px 12px;border:2px solid var(--preto);transform:rotate(-3deg);box-shadow:3px 3px 0 var(--preto);text-transform:uppercase}
+.etiqueta.azul{background:var(--azul)} .etiqueta.verde{background:var(--verde)} .etiqueta.amarela{background:var(--amarelo);color:var(--preto)}
+.btn{display:block;width:100%;text-align:center;font-family:Anton,Impact,sans-serif;font-size:24px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;background:var(--verde);color:var(--branco);border:3px solid var(--preto);border-radius:14px;padding:16px 10px;box-shadow:var(--sombra);transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--preto)}
+.btn.vermelho{background:var(--vermelho)} .btn.azul{background:var(--azul)}
+.nota{font-size:13px;text-align:center;margin-top:10px;opacity:.85}
+.card{background:var(--branco);border:3px solid var(--preto);border-radius:16px;box-shadow:var(--sombra);padding:18px}
+
+/* topo */
+.topo{padding:26px 0 40px;text-align:center}
+.gancho{display:inline-block;background:var(--preto);color:var(--amarelo);font-weight:800;padding:6px 14px;border-radius:30px;font-size:15px;margin-bottom:14px}
+.topo h1{font-size:50px;margin:6px 0 10px}
+.topo h1 .num{color:var(--vermelho);-webkit-text-stroke:2px var(--preto);font-size:64px;display:block}
+.topo .sub{font-weight:600}
+.selos{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:8px 0 22px}
+.selos span{background:var(--branco);border:2px solid var(--preto);border-radius:30px;padding:4px 11px;font-size:13px;font-weight:600}
+.mosaico{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 24px}
+.mosaico .pg:nth-child(odd){transform:rotate(-2deg)} .mosaico .pg:nth-child(even){transform:rotate(2deg)}
+
+/* página do PDF (prévia) */
+.pg{background:var(--branco);border:2px solid var(--preto);border-radius:6px;box-shadow:3px 3px 0 var(--preto);aspect-ratio:210/297;overflow:hidden;position:relative}
+.pg img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pg .falta{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:600;color:#555;padding:6px;background:repeating-linear-gradient(45deg,#f4f4f4 0 8px,#fafafa 8px 16px)}
+
+/* dor */
+.dor li{list-style:none;background:var(--branco);color:var(--preto);border:3px solid var(--preto);border-radius:14px;padding:12px 14px;margin-bottom:12px;font-weight:600;box-shadow:4px 4px 0 var(--vermelho)}
+.dor li b{color:var(--vermelho)}
+.balao{display:inline-block;background:var(--branco);color:var(--preto);border:3px solid var(--preto);border-radius:18px;padding:8px 16px;font-family:Anton;font-size:26px;transform:rotate(-2deg);margin-bottom:18px}
+
+/* passos */
+.passos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.passo{text-align:center;padding:14px 10px}
+.passo .n{font-family:Anton;font-size:40px;color:var(--vermelho);line-height:1}
+.passo b{display:block;font-size:15px}
+
+/* tipos */
+.tipo{display:grid;grid-template-columns:88px 1fr;gap:14px;align-items:center;margin-bottom:14px}
+.tipo h3{font-size:22px}
+.tipo .qtd{display:inline-block;background:var(--amarelo);border:2px solid var(--preto);font-weight:800;font-size:13px;padding:1px 8px;border-radius:20px;margin-bottom:4px}
+.tipo p{font-size:14px}
+.total{text-align:center;font-family:Anton;font-size:30px;margin-top:10px}
+.total span{color:var(--vermelho)}
+
+/* benefícios */
+.benef{display:grid;gap:12px}
+.benef .card{display:flex;gap:12px;align-items:flex-start;padding:14px}
+.benef .ic{font-size:28px;line-height:1}
+.benef b{display:block}
+
+/* conta */
+.conta{text-align:center}
+.conta .grande{font-family:Anton;font-size:56px;color:var(--vermelho);-webkit-text-stroke:1.5px var(--preto);line-height:1}
+
+/* planos */
+.planos{display:grid;gap:22px}
+.plano{position:relative;padding:24px 18px}
+.plano.destaque{border-width:4px;background:#fffbe8;transform:none}
+.plano .faixa{position:absolute;top:-16px;left:50%;transform:translateX(-50%) rotate(-2deg);white-space:nowrap}
+.plano h3{font-size:30px;text-align:center}
+.plano .ativ{text-align:center;font-weight:800;font-size:18px;color:var(--azul)}
+.plano .preco{text-align:center;font-family:Anton;font-size:60px;line-height:1;margin:10px 0 2px}
+.plano .preco small{font-size:24px;vertical-align:top}
+.plano .unico{text-align:center;font-size:13px;margin-bottom:12px}
+.plano ul{list-style:none;margin:12px 0 18px;font-size:14px}
+.plano li{padding:5px 0;border-bottom:1px dashed #ccc}
+.plano li.nao{opacity:.6;text-decoration:line-through}
+.dobro{background:var(--preto);color:var(--amarelo);text-align:center;font-weight:800;padding:12px;border-radius:12px;margin:0 0 20px;transform:rotate(-1deg)}
+table.comp{width:100%;border-collapse:collapse;font-size:14px;margin-top:26px;background:var(--branco);border:3px solid var(--preto)}
+.comp th,.comp td{border:1px solid #ddd;padding:8px 6px;text-align:center}
+.comp td:first-child,.comp th:first-child{text-align:left}
+.comp th{background:var(--preto);color:var(--branco);font-weight:600}
+.comp .s{color:var(--verde);font-weight:800}.comp .x{color:var(--vermelho);font-weight:800}
+
+/* bumps */
+.bump{margin-bottom:18px}
+.bump .tira{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.aviso-tesoura{background:#fff2f2;border:2px dashed var(--vermelho);border-radius:10px;padding:8px 10px;font-size:13px;font-weight:600}
+
+/* para quem */
+.quem{display:grid;gap:14px}
+.quem ul{list-style:none;font-size:15px}
+.quem li{padding:4px 0}
+
+/* aviso */
+.aviso{background:var(--azul);color:var(--branco);border:3px solid var(--preto);border-radius:16px;padding:20px;box-shadow:var(--sombra);text-align:center}
+.aviso h2{font-size:28px}
+
+/* garantia */
+.garantia{display:flex;gap:16px;align-items:center}
+.selo7{flex:0 0 96px;height:96px;border-radius:50%;background:var(--verde);color:var(--branco);border:3px solid var(--preto);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Anton;font-size:36px;line-height:.9;box-shadow:4px 4px 0 var(--preto);transform:rotate(-6deg)}
+.selo7 small{font-size:13px}
+
+/* faq */
+details{color:var(--preto);border:3px solid var(--preto);border-radius:12px;margin-bottom:10px;background:var(--branco);box-shadow:3px 3px 0 var(--preto)}
+summary{cursor:pointer;font-weight:800;padding:14px 40px 14px 14px;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:14px;top:8px;font-family:Anton;font-size:26px}
+details[open] summary::after{content:"–"}
+details p{padding:0 14px 14px;font-size:15px}
+
+footer{background:var(--preto);color:#bbb;font-size:13px;text-align:center;padding:28px 18px 110px}
+footer b{color:var(--branco)}
+
+/* barra fixa */
+.fixa{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--amarelo);border-top:3px solid var(--preto);transform:translateY(110%);transition:transform .25s;z-index:50}
+.fixa.on{transform:none}
+.fixa .btn{font-size:19px;white-space:nowrap;padding:12px 8px;max-width:520px;margin:0 auto}
+@media (min-width:700px){ .topo h1{font-size:64px} .topo h1 .num{font-size:84px} }
+</style>
+</head>
+<body>
+
+<!-- 1. TOPO -->
+<header class="topo raios">
+  <div class="wrap">
+    <span class="gancho">Mãe, antes de entregar o celular de novo…</span>
+    <h1><span class="num">+3.000</span> atividades para imprimir nas férias</h1>
+    <p class="sub">Para crianças de 4 a 9 anos. Preto e branco, com gabarito. Chega no seu e-mail logo após a compra.</p>
+    <div class="selos"><span>📄 PDF para imprimir</span><span>🖨️ Economiza tinta</span><span>✅ Com gabarito</span></div>
+    <div class="mosaico" data-mosaico></div>
+    <a href="#planos" class="btn vermelho">Quero as atividades</a>
+    <p class="nota">Produto digital. Nada é enviado pelo correio.</p>
+  </div>
+</header>
+
+<!-- 2. A DOR -->
+<section class="listras">
+  <div class="wrap">
+    <span class="balao">“Tô entediado…”</span>
+    <h2>Você já ouviu isso <em>hoje</em>, né?</h2>
+    <ul class="dor">
+      <li>As férias são longas, e <b>ainda tem janeiro inteirinho</b> pela frente.</li>
+      <li>Você precisa trabalhar, cozinhar, resolver a casa… e a criança quer atenção o tempo todo.</li>
+      <li>Aí o celular vira babá. Não é culpa sua: <b>falta coisa pronta pra entregar</b>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 3. A SOLUÇÃO -->
+<section>
+  <div class="wrap">
+    <span class="etiqueta azul">A solução</span>
+    <h2 style="margin-top:12px">É só <em>imprimir</em> e entregar</h2>
+    <p class="sub">Atividades prontas, organizadas por tipo. Você imprime a folha e a criança se diverte no papel.</p>
+    <div class="passos">
+      <div class="card passo"><div class="n">1</div><b>Você compra</b>pagamento seguro</div>
+      <div class="card passo"><div class="n">2</div><b>Recebe no e-mail</b>logo após a compra</div>
+      <div class="card passo"><div class="n">3</div><b>Imprime</b>em casa ou na gráfica</div>
+      <div class="card passo"><div class="n">4</div><b>Entrega</b>e pronto</div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. O QUE TEM DENTRO -->
+<section class="raios" id="dentro">
+  <div class="wrap">
+    <span class="etiqueta">Tudo isso no plano completo</span>
+    <h2 style="margin-top:12px">O que tem <em>dentro</em></h2>
+    <p class="sub">10 tipos de atividade. Abaixo, páginas de verdade de cada PDF.</p>
+    <div data-tipos></div>
+    <p class="total">Total: <span>3.020</span> atividades</p>
+  </div>
+</section>
+
+<!-- 5. BENEFÍCIOS -->
+<section>
+  <div class="wrap">
+    <h2>Pensado para a <em>vida real</em></h2>
+    <div class="benef">
+      <div class="card"><span class="ic">🖤</span><div><b>Preto e branco</b>Economiza tinta colorida. Feito para a impressora de casa.</div></div>
+      <div class="card"><span class="ic">🔁</span><div><b>Imprime quantas vezes quiser</b>Serve para os irmãos e para repetir a atividade preferida (uso familiar).</div></div>
+      <div class="card"><span class="ic">✅</span><div><b>Gabarito no final</b>Cada PDF traz as respostas, para você conferir rapidinho.</div></div>
+      <div class="card"><span class="ic">🗂️</span><div><b>Organizado por tipo e dificuldade</b>Um PDF para cada tipo de atividade. Labirintos vêm em fácil, médio e difícil.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. A CONTA -->
+<section class="listras conta">
+  <div class="wrap">
+    <h2>Faz a conta 🧮</h2>
+    <p>3.020 atividades ÷ 31 dias de janeiro =</p>
+    <p class="grande">≈ 97 por dia</p>
+    <p class="nota">(É só para ter ideia do volume. Cada família usa no seu ritmo.)</p>
+    <p style="margin-top:16px">No plano completo, isso dá <b style="color:var(--amarelo)">menos de 1 centavo por atividade</b>.</p>
+    <p class="nota" data-centavo></p>
+  </div>
+</section>
+
+<!-- 7. PLANOS -->
+<section id="planos" class="raios">
+  <div class="wrap">
+    <h2 style="text-align:center">Escolha seu <em>plano</em></h2>
+    <p class="dobro" data-dobro>Por só R$ 7 a mais você leva o dobro de atividades</p>
+    <div class="planos">
+      <div class="card plano destaque">
+        <span class="etiqueta faixa">⭐ Mais escolhido</span>
+        <h3>Plano Completo</h3>
+        <p class="ativ">+3.000 atividades (3.020)</p>
+        <p class="preco"><small>R$</small><span data-preco="completo">22,90</span></p>
+        <p class="unico">pagamento único</p>
+        <ul>
+          <li>✓ Labirintos (600)</li><li>✓ Caça-palavras (400)</li><li>✓ Matemática (520)</li>
+          <li>✓ Caligrafia (300)</li><li>✓ Lógica e sequências (300)</li><li>✓ Ligue os pontos (180)</li>
+          <li>✓ Sudoku infantil (300)</li><li>✓ Conte e escreva (200)</li><li>✓ Desenho espelho (160)</li>
+          <li>✓ Jogos em família (60)</li>
+        </ul>
+        <a class="btn" data-checkout="completo" href="#CHECKOUT_CAKTO_COMPLETO">Quero o completo</a>
+      </div>
+      <div class="card plano">
+        <h3>Plano Básico</h3>
+        <p class="ativ">+1.500 atividades</p>
+        <p class="preco"><small>R$</small><span data-preco="basico">15,90</span></p>
+        <p class="unico">pagamento único</p>
+        <ul>
+          <li>✓ Labirintos (600)</li><li>✓ Caça-palavras (400)</li><li>✓ Caligrafia (300)</li><li>✓ Conte e escreva (200)</li>
+          <li class="nao">Matemática</li><li class="nao">Lógica e sequências</li><li class="nao">Ligue os pontos</li>
+          <li class="nao">Sudoku infantil</li><li class="nao">Desenho espelho</li><li class="nao">Jogos em família</li>
+        </ul>
+        <a class="btn azul" data-checkout="basico" href="#CHECKOUT_CAKTO_BASICO">Quero o básico</a>
+      </div>
+    </div>
+    <table class="comp">
+      <tr><th>O que vem</th><th>Básico</th><th>Completo</th></tr>
+      <tr><td>Labirintos (600)</td><td class="s">✓</td><td class="s">✓</td></tr>
+      <tr><td>Caça-palavras (400)</td><td class="s">✓</td><td class="s">✓</td></tr>
+      <tr><td>Caligrafia (300)</td><td class="s">✓</td><td class="s">✓</td></tr>
+      <tr><td>Conte e escreva (200)</td><td class="s">✓</td><td class="s">✓</td></tr>
+      <tr><td>Matemática (520)</td><td class="x">✗</td><td class="s">✓</td></tr>
+      <tr><td>Lógica e sequências (300)</td><td class="x">✗</td><td class="s">✓</td></tr>
+      <tr><td>Ligue os pontos (180)</td><td class="x">✗</td><td class="s">✓</td></tr>
+      <tr><td>Sudoku infantil (300)</td><td class="x">✗</td><td class="s">✓</td></tr>
+      <tr><td>Desenho espelho (160)</td><td class="x">✗</td><td class="s">✓</td></tr>
+      <tr><td>Jogos em família (60)</td><td class="x">✗</td><td class="s">✓</td></tr>
+      <tr><th>Total</th><th>1.500</th><th>3.020</th></tr>
+    </table>
+    <p class="nota">Os dois planos: PDF A4 preto e branco, com gabarito, garantia de 7 dias.</p>
+  </div>
+</section>
+
+<!-- 8. EXTRAS -->
+<section>
+  <div class="wrap">
+    <span class="etiqueta amarela">Opcional</span>
+    <h2 style="margin-top:12px">Extras opcionais <em>no checkout</em></h2>
+    <p class="sub">Na hora de pagar, você pode adicionar estes packs, se quiser. Eles são vendidos à parte e <b>não estão inclusos</b> nos planos.</p>
+    <div class="card bump">
+      <h3>Pack de Colorir</h3>
+      <p><b>250 páginas:</b> 160 mandalas + 90 padrões para colorir.</p>
+      <div class="tira" data-previa="BONUS-A-Pack-de-Colorir"></div>
+      <p><b>+ R$ <span data-preco="bumpColorir">9,90</span></b> no checkout</p>
+    </div>
+    <div class="card bump">
+      <h3>Pack Recortar e Montar</h3>
+      <p><b>180 atividades:</b> 70 linhas de recorte, 40 formas, 40 quebra-cabeças e 30 dobraduras (cubo, pirâmide, prisma).</p>
+      <div class="tira" data-previa="BONUS-B-Pack-Recortar-e-Montar"></div>
+      <p class="aviso-tesoura">✂️ Use tesoura sem ponta, sempre com um adulto por perto.</p>
+      <p style="margin-top:8px"><b>+ R$ <span data-preco="bumpRecortar">9,90</span></b> no checkout</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. PARA QUEM É -->
+<section class="raios">
+  <div class="wrap">
+    <h2>É para você?</h2>
+    <div class="quem">
+      <div class="card"><h3 style="color:var(--verde)">✓ É para quem…</h3><ul>
+        <li>• tem criança de 4 a 9 anos em casa (filho, neto, sobrinho);</li>
+        <li>• quer atividade pronta para imprimir e entregar;</li>
+        <li>• tem impressora em casa ou uma gráfica perto.</li></ul></div>
+      <div class="card"><h3 style="color:var(--vermelho)">✗ Não é para quem…</h3><ul>
+        <li>• quer receber um produto físico em casa;</li>
+        <li>• quer só atividades coloridas (aqui é tudo preto e branco);</li>
+        <li>• não tem como imprimir.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. AVISO -->
+<section>
+  <div class="wrap">
+    <div class="aviso">
+      <h2>📩 Atenção: produto digital</h2>
+      <p>Você recebe arquivos <b>PDF por e-mail</b>, para imprimir em casa ou na gráfica.<br><b>Nada é enviado pelo correio.</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- 11. GARANTIA -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="card garantia">
+      <div class="selo7">7<small>DIAS</small></div>
+      <div><h3 style="font-size:24px">Garantia de 7 dias</h3>
+      <p style="font-size:15px">Não gostou? Peça o reembolso em até 7 dias após a compra (direito de arrependimento do Código de Defesa do Consumidor para compras online).</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. FAQ -->
+<section class="listras">
+  <div class="wrap">
+    <h2>Perguntas <em style="color:var(--amarelo)">frequentes</em></h2>
+    <details><summary>É físico? Vai chegar pelo correio?</summary><p>Não. É um produto digital: arquivos PDF enviados por e-mail. Você imprime em casa ou na gráfica.</p></details>
+    <details><summary>Gasta muita tinta?</summary><p>Todas as páginas são em preto e branco, pensadas para impressora de casa. Para economizar ainda mais, use o modo “rascunho” ou “econômico” da impressora.</p></details>
+    <details><summary>Para que idade é?</summary><p>Para crianças de 4 a 9 anos. O material não é separado por idade: cada tipo tem atividades mais fáceis e mais difíceis, e você escolhe as que combinam com a criança.</p></details>
+    <details><summary>Posso imprimir mais de uma vez?</summary><p>Sim. Pode imprimir quantas vezes quiser, para uso da sua família (inclusive para os irmãos). Só não pode revender.</p></details>
+    <details><summary>Como eu recebo?</summary><p>Logo após a compra aprovada, chega um e-mail com o link para baixar os PDFs. Confira também a caixa de spam e a aba “Promoções”.</p></details>
+    <details><summary>Funciona no celular?</summary><p>Você pode comprar e baixar pelo celular e mandar imprimir de lá. As atividades são feitas para o papel: o ideal é imprimir.</p></details>
+    <details><summary>Qual a diferença entre os planos?</summary><p>O Básico tem 4 tipos de atividade (1.500 no total). O Completo tem os 10 tipos (3.020 no total). Por R$ 7 a mais, você leva o dobro.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso respondendo o e-mail da compra ou pelo contato no rodapé.</p></details>
+  </div>
+</section>
+
+<!-- 13. ÚLTIMO CHAMADO -->
+<section class="raios" style="text-align:center">
+  <div class="wrap">
+    <h2>Criança longe da tela, e você com <em>um pouquinho de paz</em></h2>
+    <p class="sub">+3.000 atividades. É só imprimir e entregar.</p>
+    <a class="btn" data-checkout="completo" href="#CHECKOUT_CAKTO_COMPLETO">Completo: R$ <span data-preco="completo">22,90</span></a>
+    <div style="height:14px"></div>
+    <a class="btn azul" data-checkout="basico" href="#CHECKOUT_CAKTO_BASICO">Básico: R$ <span data-preco="basico">15,90</span></a>
+    <p class="nota">Pagamento único · Produto digital (PDF) · Garantia de 7 dias</p>
+  </div>
+</section>
+
+<!-- 14. RODAPÉ -->
+<footer>
+  <p><b>Férias de Papel</b> · Produto digital para uso familiar. Proibida a revenda ou distribuição.</p>
+  <p style="margin-top:8px">CNPJ: <!-- CNPJ_AQUI -->00.000.000/0000-00 · Contato: <!-- CONTATO_AQUI -->seu-email@exemplo.com</p>
+</footer>
+
+<div class="fixa" id="fixa"><a href="#planos" class="btn vermelho">A partir de R$ <span data-preco="basico">15,90</span></a></div>
+
+<script>
+/* Tipos e prévias: as imagens saem dos PDFs reais (rode gerar-previas.sh) */
+const TIPOS = [
+  ["01-Labirintos","Labirintos",600,"Fácil, médio e difícil."],
+  ["02-Caca-palavras","Caça-palavras",400,"10 temas. No difícil, tem palavra na diagonal."],
+  ["03-Matematica","Matemática",520,"Soma, subtração, tabuada e divisão exata."],
+  ["04-Caligrafia","Caligrafia",300,"Letras, números de 0 a 20, sílabas e palavras para cobrir o pontilhado."],
+  ["05-Logica-sequencias","Lógica e sequências",300,"Sequências e padrões para completar."],
+  ["06-Ligue-os-pontos","Ligue os pontos",180,"Formas que aparecem quando a criança liga os pontos."],
+  ["07-Sudoku-infantil","Sudoku infantil",300,"Grades 4x4 e 6x6."],
+  ["08-Conte-e-escreva","Conte e escreva",200,"Contar as figuras e escrever o número."],
+  ["09-Desenho-espelho","Desenho espelho",160,"Completar a outra metade do desenho."],
+  ["10-Jogos-em-familia","Jogos em família",60,"Jogo da velha, pontinhos e outros para jogar junto."]
+];
+const fmt = v => v.toFixed(2).replace(".",",");
+function pagina(nome,n){
+  const d=document.createElement("div");d.className="pg";
+  const i=new Image();i.loading="lazy";i.decoding="async";i.width=210;i.height=297;
+  i.alt="Página real do PDF "+nome;i.src="img/previas/"+nome+"-p"+n+".webp";
+  i.onerror=()=>{i.remove();d.insertAdjacentHTML("beforeend",'<div class="falta">prévia real<br>entra aqui</div>')};
+  d.appendChild(i);return d;
+}
+// mosaico do topo: 6 páginas de PDFs diferentes
+const mos=document.querySelector("[data-mosaico]");
+[0,1,2,3,6,8].forEach(k=>mos.appendChild(pagina(TIPOS[k][0],2)));
+mos.querySelectorAll("img").forEach((im,ix)=>{ if(ix<3){im.loading="eager";im.fetchPriority="high"} });
+// lista de tipos
+const box=document.querySelector("[data-tipos]");
+TIPOS.forEach(([arq,nome,qtd,desc])=>{
+  const t=document.createElement("div");t.className="tipo";
+  t.appendChild(pagina(arq,2));
+  t.insertAdjacentHTML("beforeend",`<div><span class="qtd">${qtd.toLocaleString("pt-BR")} atividades</span><h3>${nome}</h3><p>${desc}</p></div>`);
+  box.appendChild(t);
+});
+// prévias dos bumps (3 páginas cada)
+document.querySelectorAll("[data-previa]").forEach(el=>[2,3,4].forEach(n=>el.appendChild(pagina(el.dataset.previa,n))));
+// preços
+document.querySelectorAll("[data-preco]").forEach(el=>el.textContent=fmt(PRECOS[el.dataset.preco]));
+const dif=PRECOS.completo-PRECOS.basico;
+document.querySelector("[data-dobro]").textContent=`Por só R$ ${fmt(dif)} a mais você leva o dobro de atividades`;
+document.querySelector("[data-centavo]").textContent=`R$ ${fmt(PRECOS.completo)} ÷ 3.020 = R$ ${(PRECOS.completo/3020).toFixed(4).replace(".",",")} por atividade`;
+// links do checkout + repasse das UTMs
+const qs=new URLSearchParams(location.search);
+document.querySelectorAll("[data-checkout]").forEach(a=>{
+  let url=LINKS[a.dataset.checkout];
+  if(/^https?:/.test(url) && [...qs].length){
+    const u=new URL(url);
+    qs.forEach((v,k)=>{ if(/^(utm_|fbclid|src|sck)/.test(k)) u.searchParams.set(k,v) });
+    url=u.toString();
+  }
+  a.href=url;
+});
+// barra fixa depois de rolar
+const fixa=document.getElementById("fixa"),planos=document.getElementById("planos");
+let visivelPlanos=false;
+new IntersectionObserver(e=>{visivelPlanos=e[0].isIntersecting;att()}).observe(planos);
+function att(){fixa.classList.toggle("on",scrollY>650&&!visivelPlanos)}
+addEventListener("scroll",att,{passive:true});
+</script>
+</body>
+</html>
