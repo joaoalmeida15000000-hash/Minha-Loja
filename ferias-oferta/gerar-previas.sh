@@ -29,7 +29,7 @@ import sys,glob,os
 from PIL import Image,ImageDraw,ImageFont
 tmp,mock=sys.argv[1],sys.argv[2]
 def capa(n):
-    f=sorted(glob.glob(f"{tmp}/{n}-*.png")); return f[0] if f else None
+    f=sorted(glob.glob(f"{tmp}/{n}-*.png")); return (f[1] if len(f)>1 else f[0]) if f else None
 def fonte(t):
     c="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
     return ImageFont.truetype(c,t) if os.path.exists(c) else ImageFont.load_default()

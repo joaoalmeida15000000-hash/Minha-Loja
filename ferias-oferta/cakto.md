@@ -18,7 +18,7 @@ Fonte: docs.cakto.com.br, página "Criar Order Bump".
 - **Descrição completa:**
   Atividades infantis em PDF para imprimir nas férias, para crianças de 4 a 9 anos.
   Produto 100% digital: você recebe os arquivos por e-mail. Nada é enviado pelo correio.
-  Todas as páginas são A4, em preto e branco (economiza tinta) e cada PDF tem gabarito no final.
+  Todas as páginas são A4, em preto e branco (economiza tinta). Os PDFs com resposta certa têm gabarito no final (Caligrafia e Desenho espelho não precisam).
   Pode imprimir quantas vezes quiser, para uso da sua família.
 - **O que recebe (4 PDFs, 1.500 atividades):**
   - Labirintos: 600 (fácil, médio e difícil)
@@ -82,7 +82,7 @@ Obrigado pela compra. Suas atividades estão prontas para baixar:
 **Como imprimir e gastar menos:**
 - Papel A4, tamanho real (100%).
 - Preto e branco (escala de cinza), no modo econômico/rascunho.
-- O gabarito fica no final de cada PDF: não precisa imprimir.
+- O gabarito fica no final dos PDFs que têm resposta certa: não precisa imprimir.
 - Pode imprimir quantas vezes quiser, para uso da sua família.
 
 **Lembrete:** este é um produto digital (PDF). Nada é enviado pelo correio.

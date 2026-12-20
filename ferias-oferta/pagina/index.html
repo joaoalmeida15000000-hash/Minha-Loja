@@ -133,13 +133,21 @@ summary::after{content:"+";position:absolute;right:14px;top:8px;font-family:Anto
 details[open] summary::after{content:"–"}
 details p{padding:0 14px 14px;font-size:15px}
 
-footer{background:var(--preto);color:#bbb;font-size:13px;text-align:center;padding:28px 18px 110px}
+footer{background:var(--preto);color:#bbb;font-size:13px;text-align:center;padding:28px 18px 120px}
 footer b{color:var(--branco)}
 
 /* barra fixa */
-.fixa{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--amarelo);border-top:3px solid var(--preto);transform:translateY(110%);transition:transform .25s;z-index:50}
+.fixa{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:540px;margin:0 auto;display:flex;align-items:center;gap:12px;background:var(--branco);border:3px solid var(--preto);border-radius:18px;box-shadow:0 6px 0 var(--preto),0 12px 30px rgba(0,0,0,.25);padding:8px 8px 8px 10px;transform:translateY(140%);transition:transform .3s cubic-bezier(.2,.9,.3,1.2);z-index:50}
 .fixa.on{transform:none}
-.fixa .btn{font-size:19px;white-space:nowrap;padding:12px 8px;max-width:520px;margin:0 auto}
+.fixa .mini{flex:0 0 44px;height:58px;border:2px solid var(--preto);border-radius:4px;overflow:hidden;transform:rotate(-4deg);background:#fff}
+.fixa .mini img{width:100%;height:100%;object-fit:cover;object-position:top}
+.fixa .info{flex:1;min-width:0;line-height:1.15}
+.fixa .info small{display:block;overflow:hidden;text-overflow:ellipsis;font-size:11px;font-weight:600;color:#555;white-space:nowrap}
+.fixa .info strong{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;letter-spacing:.3px}
+.fixa .info strong em{font-style:normal;font-size:14px;vertical-align:top;margin-right:2px}
+.fixa .ir{flex:0 0 auto;font-family:Anton,Impact,sans-serif;font-size:18px;letter-spacing:.5px;text-transform:uppercase;text-decoration:none;color:#fff;background:var(--verde);border:3px solid var(--preto);border-radius:12px;padding:12px 14px;box-shadow:3px 3px 0 var(--preto);white-space:nowrap}
+.fixa .ir:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--preto)}
+@media (max-width:359px){ .fixa .mini{display:none} .fixa .ir{font-size:16px;padding:11px 10px} .fixa .info strong{font-size:23px} }
 @media (min-width:700px){ .topo h1{font-size:64px} .topo h1 .num{font-size:84px} }
 </style>
 </head>
@@ -204,7 +212,7 @@ footer b{color:var(--branco)}
     <div class="benef">
       <div class="card"><span class="ic">🖤</span><div><b>Preto e branco</b>Economiza tinta colorida. Feito para a impressora de casa.</div></div>
       <div class="card"><span class="ic">🔁</span><div><b>Imprime quantas vezes quiser</b>Serve para os irmãos e para repetir a atividade preferida (uso familiar).</div></div>
-      <div class="card"><span class="ic">✅</span><div><b>Gabarito no final</b>Cada PDF traz as respostas, para você conferir rapidinho.</div></div>
+      <div class="card"><span class="ic">✅</span><div><b>Gabarito no final</b>Os PDFs com resposta certa trazem o gabarito, para você conferir rapidinho. (Caligrafia e Desenho espelho não precisam.)</div></div>
       <div class="card"><span class="ic">🗂️</span><div><b>Organizado por tipo e dificuldade</b>Um PDF para cada tipo de atividade. Labirintos vêm em fácil, médio e difícil.</div></div>
     </div>
   </div>
@@ -366,7 +374,11 @@ footer b{color:var(--branco)}
   <p style="margin-top:8px">CNPJ: <!-- CNPJ_AQUI -->00.000.000/0000-00 · Contato: <!-- CONTATO_AQUI -->seu-email@exemplo.com</p>
 </footer>
 
-<div class="fixa" id="fixa"><a href="#planos" class="btn vermelho">A partir de R$ <span data-preco="basico">15,90</span></a></div>
+<div class="fixa" id="fixa" role="region" aria-label="Comprar">
+  <div class="mini"><img src="img/previas/01-Labirintos-p2.webp" alt="" width="44" height="58" loading="lazy"></div>
+  <div class="info"><small>Planos a partir de</small><strong><em>R$</em><span data-preco="basico">15,90</span></strong><small>PDF · garantia de 7 dias</small></div>
+  <a href="#planos" class="ir">Ver planos</a>
+</div>
 
 <script>
 /* Tipos e prévias: as imagens saem dos PDFs reais (rode gerar-previas.sh) */
