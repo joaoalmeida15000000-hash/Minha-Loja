@@ -15,11 +15,13 @@ pdfs=(produto/*.pdf produto/bumps/*.pdf)
 for pdf in "${pdfs[@]}"; do
   nome=$(basename "$pdf" .pdf)
   echo "-> $nome"
-  # páginas 1 (capa) a 4: 2-4 são atividades
-  pdftoppm -f 1 -l 4 -r 60 -png "$pdf" "$TMP/$nome"
-  for png in "$TMP/$nome"-*.png; do
-    n=$(echo "$png" | sed -E 's/.*-0*([0-9]+)\.png/\1/')
-    convert "$png" -resize 420x -quality 72 "$PREV/$nome-p$n.webp"
+  # páginas 1 (capa) a 4 e uma página do meio (mostra a dificuldade maior)
+  total=$(pdfinfo "$pdf" | awk '/^Pages/{print $2}')
+  meio=$(( total / 2 ))
+  for n in 1 2 3 4 $meio; do
+    pdftoppm -f $n -l $n -r 90 -png -singlefile "$pdf" "$TMP/$nome-$(printf %03d $n)"
+    alvo="$PREV/$nome-p$n.webp"; [ "$n" = "$meio" ] && alvo="$PREV/$nome-meio.webp"
+    convert "$TMP/$nome-$(printf %03d $n).png" -resize 520x -quality 74 "$alvo"
   done
 done
 
