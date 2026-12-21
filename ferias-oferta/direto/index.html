@@ -594,7 +594,7 @@ const TIPOS = [
 ];
 const $=id=>document.getElementById(id);
 const fmt=v=>v.toFixed(2).replace(".",",");
-const src=k=>(window.IMGS&&IMGS[k])||("https://cdn.jsdelivr.net/gh/joaoalmeida15000000-hash/Minha-Loja@a627849ac1a8f85e54d56f6948d4117914c7b160/ferias-oferta/pagina/img/previas/"+k+".webp");
+const src=k=>(window.IMGS&&IMGS[k])||("https://cdn.jsdelivr.net/gh/joaoalmeida15000000-hash/Minha-Loja@10b17d5d68c02589ff16d3745b09fc10936dcec3/ferias-oferta/pagina/img/previas/"+k+".webp");
 function pagina(k,alt){
   const d=document.createElement("div");d.className="pg";
   const i=new Image();i.loading="lazy";i.decoding="async";i.width=210;i.height=297;i.alt=alt||"Página real do produto";i.src=src(k);
