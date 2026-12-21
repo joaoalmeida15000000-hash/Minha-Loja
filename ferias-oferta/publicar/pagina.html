@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Férias de Papel: +3.000 atividades para imprimir nas férias</title>
+<meta name="claude:search" content="Página de vendas mobile de atividades infantis em PDF para imprimir nas férias, com uma impressora animada, explorador interativo das páginas reais, calculadora de dias, dois planos lado a lado, extras opcionais e perguntas frequentes. Visual amarelo e vermelho estilo anúncio, com folhas de papel e fita adesiva. Também chamada de landing page ou página de oferta.">
+<meta name="description" content="Atividades infantis em PDF para imprimir, de 4 a 9 anos. Preto e branco, pronto para imprimir. Chega no seu e-mail logo após a compra.">
+<meta name="theme-color" content="#FFD23F">
+<!-- PIXEL_META_AQUI -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;800&display=swap" rel="stylesheet">
+<script>
+/* ====== TROQUE AQUI: PREÇOS E LINKS ====== */
+const PRECOS = { basico: 15.90, completo: 22.90, bumpColorir: 9.90, bumpRecortar: 9.90 };
+const LINKS  = { basico: "#CHECKOUT_CAKTO_BASICO", completo: "#CHECKOUT_CAKTO_COMPLETO" };
+</script>
+<style>
+:root{
+  --am:#FFD23F; --am2:#FFE27A; --vm:#EB2D2D; --pt:#141414; --br:#fff; --az:#286EDC; --vd:#1EAA5A;
+  --papel:#FFFDF6; --linha:#d9e4f5;
+  --s:5px 5px 0 var(--pt);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{font:16px/1.55 Poppins,system-ui,sans-serif;color:var(--pt);background:var(--br);overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.02;letter-spacing:.3px}
+h2{font-size:clamp(34px,9vw,48px);margin-bottom:12px}
+.w{max-width:600px;margin:0 auto;padding:0 18px}
+section{padding:54px 0;position:relative}
+.lead{font-size:17px;margin-bottom:24px;max-width:34em}
+.mini{font-size:13px;opacity:.8}
+:focus-visible{outline:3px solid var(--az);outline-offset:3px}
+
+/* fundos */
+.amarelo{background:var(--am)}
+.raios{background:var(--am) repeating-conic-gradient(from -4deg at 50% 18%,var(--am) 0 9deg,var(--am2) 9deg 18deg)}
+.preto{background:var(--pt);color:#fff}
+.caderno{background:var(--papel) repeating-linear-gradient(180deg,transparent 0 31px,var(--linha) 31px 32px)}
+.caderno::before{content:"";position:absolute;top:0;bottom:0;left:22px;width:2px;background:#f3a6a6}
+
+/* papel, fita e selo */
+.folha{position:relative;background:var(--br);border:3px solid var(--pt);border-radius:6px;box-shadow:var(--s)}
+.fita{position:absolute;width:86px;height:26px;background:rgba(255,226,122,.85);border-left:2px dashed rgba(0,0,0,.12);border-right:2px dashed rgba(0,0,0,.12);top:-14px;left:50%;transform:translateX(-50%) rotate(-3deg);z-index:2}
+.selo{display:inline-block;font-weight:800;font-size:13.5px;padding:5px 12px;border:2px solid var(--pt);border-radius:999px;background:var(--br);box-shadow:2px 2px 0 var(--pt)}
+.etq{display:inline-block;background:var(--vm);color:#fff;font-weight:800;font-size:14px;padding:4px 12px;border:2px solid var(--pt);transform:rotate(-2.5deg);box-shadow:3px 3px 0 var(--pt);margin-bottom:12px}
+.etq.az{background:var(--az)} .etq.vd{background:var(--vd)} .etq.br{background:#fff;color:var(--pt)}
+
+/* botões */
+.btn{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:100%;min-height:66px;text-align:center;text-decoration:none;color:#fff;background:linear-gradient(180deg,#2bd174,var(--vd) 55%,#168a47);border:3px solid var(--pt);border-radius:18px;padding:12px 62px 12px 20px;box-shadow:0 6px 0 var(--pt);transition:transform .1s,box-shadow .1s;overflow:hidden;cursor:pointer;font:inherit}
+.btn b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:25px;letter-spacing:.6px;line-height:1.05;text-shadow:0 2px 0 rgba(0,0,0,.22)}
+.btn small{font-size:13px;font-weight:600}
+.btn i{position:absolute;right:12px;top:50%;width:38px;height:38px;margin-top:-19px;border-radius:50%;background:#fff;border:2px solid var(--pt);display:grid;place-items:center}
+.btn i svg{width:20px;height:20px}
+.btn::before{content:"";position:absolute;top:0;left:-50%;width:35%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg);animation:brilho 3.6s 1.5s infinite}
+@keyframes brilho{0%,72%{left:-50%}100%{left:130%}}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 var(--pt)}
+.btn.vm{background:linear-gradient(180deg,#ff5050,var(--vm) 55%,#c11d1d)}
+.btn.az{background:linear-gradient(180deg,#4a90ff,var(--az) 55%,#1d55ad)}
+
+/* ===== TOPO ===== */
+.topo{padding:22px 0 46px;overflow:hidden}
+.marca{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.marca span{font-family:Anton;font-size:22px}
+.marca span em{font-style:normal;color:var(--vm)}
+.marca span{white-space:nowrap}
+@media (max-width:359px){.marca span{font-size:19px}.marca .selo{font-size:12px;padding:4px 9px}}
+.gancho{display:inline-block;background:var(--pt);color:var(--am);font-weight:800;font-size:15px;padding:8px 16px;border-radius:999px;transform:rotate(-1.5deg)}
+.topo h1{font-size:clamp(46px,13vw,76px);margin:16px 0 12px;text-transform:uppercase}
+.topo h1 .n{display:block;font-size:1.45em;color:var(--vm);-webkit-text-stroke:3px var(--pt);paint-order:stroke fill;text-shadow:5px 5px 0 var(--pt);line-height:.95}
+.topo .lead{font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 28px}
+
+/* impressora */
+.impressora{position:relative;margin:10px auto 34px;width:min(100%,380px)}
+.imp-corpo{position:relative;z-index:3;height:92px;background:linear-gradient(180deg,#2b2b2b,var(--pt));border:3px solid var(--pt);border-radius:18px 18px 10px 10px;box-shadow:0 6px 0 #000}
+.imp-corpo::before{content:"";position:absolute;left:18px;right:18px;bottom:16px;height:12px;border-radius:6px;background:#000;box-shadow:inset 0 3px 4px rgba(255,255,255,.08)}
+.imp-luz{position:absolute;top:18px;right:22px;width:12px;height:12px;border-radius:50%;background:var(--vd);box-shadow:0 0 10px var(--vd);animation:pisca 1.3s infinite}
+@keyframes pisca{50%{opacity:.35}}
+.imp-txt{position:absolute;top:13px;left:20px;color:#fff;font-weight:800;font-size:13px;opacity:.75}
+.bandeja{position:relative;z-index:2;margin:-26px auto 0;width:74%;aspect-ratio:210/318;overflow:hidden}
+.saida{position:absolute;left:0;right:0;top:26px;aspect-ratio:210/297;background:#fff;border:2px solid var(--pt);border-radius:3px;box-shadow:4px 6px 0 rgba(0,0,0,.25);transform:translateY(-55%)}
+.saida img{width:100%;height:100%;object-fit:cover;object-position:top}
+.saida.imprimindo{animation:imprime 2.4s cubic-bezier(.45,.05,.3,1) forwards}
+@keyframes imprime{0%{transform:translateY(-55%)}100%{transform:translateY(0)}}
+.pilha{position:absolute;bottom:-14px;width:44%;aspect-ratio:210/297;background:#fff;border:2px solid var(--pt);border-radius:3px;box-shadow:3px 3px 0 var(--pt);overflow:hidden;z-index:1}
+.pilha img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pilha.e{left:-8px;transform:rotate(-12deg)} .pilha.d{right:-8px;transform:rotate(11deg)}
+.legenda-imp{text-align:center;font-size:13px;font-weight:600;margin-top:30px}
+@media (prefers-reduced-motion:reduce){.saida{transform:none}.saida.imprimindo,.imp-luz,.btn::before{animation:none}}
+
+/* ===== DOR ===== */
+.dor .w{padding-left:44px}
+.fala{font-family:Anton;font-size:clamp(34px,10vw,46px);line-height:1;margin-bottom:22px;transform:rotate(-2deg);display:inline-block;background:#fff;border:3px solid var(--pt);border-radius:22px;padding:10px 20px;box-shadow:var(--s);position:relative}
+.fala::after{content:"";position:absolute;left:34px;bottom:-18px;border:9px solid transparent;border-top:14px solid var(--pt)}
+.dor p{font-size:18px;margin-bottom:14px;max-width:30em}
+.dor p strong{background:linear-gradient(transparent 58%,var(--am) 58%)}
+
+/* ===== PASSOS ===== */
+.passos{list-style:none;display:grid;gap:0;counter-reset:p;position:relative}
+.passos::before{content:"";position:absolute;left:27px;top:20px;bottom:20px;border-left:3px dashed var(--pt)}
+.passos li{position:relative;display:grid;grid-template-columns:58px 1fr;gap:14px;align-items:center;padding:10px 0}
+.passos .bola{width:58px;height:58px;border-radius:50%;border:3px solid var(--pt);background:var(--br);display:grid;place-items:center;box-shadow:3px 3px 0 var(--pt);z-index:1}
+.passos .bola svg{width:28px;height:28px}
+.passos li:last-child .bola{background:var(--vd)}
+.passos b{display:block;font-size:18px}
+.passos span{font-size:15px}
+
+/* ===== EXPLORADOR ===== */
+.abas{position:relative;display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin:0 -18px;padding-left:18px;padding-right:18px;scroll-snap-type:x proximity;scrollbar-width:none}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:none;scroll-snap-align:start;font:600 14.5px Poppins,sans-serif;padding:10px 15px;border:2px solid var(--pt);border-radius:999px;background:#fff;color:var(--pt);cursor:pointer;min-height:44px;white-space:nowrap}
+.aba[aria-selected=true]{background:var(--pt);color:var(--am);box-shadow:3px 3px 0 var(--vm)}
+.painel{padding:18px 16px 16px}
+.painel-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px}
+.painel h3{font-size:32px}
+.qtd{flex:none;text-align:center;background:var(--vm);color:#fff;border:2px solid var(--pt);border-radius:12px;padding:4px 10px;transform:rotate(3deg);box-shadow:2px 2px 0 var(--pt)}
+.qtd b{display:block;font-family:Anton;font-weight:400;font-size:26px;line-height:1}
+.qtd small{font-size:11px;font-weight:600}
+.painel p{font-size:15px;margin-bottom:10px}
+.noplano{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.noplano span{font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;border:2px solid var(--pt)}
+.noplano .sim{background:#dff6e8} .noplano .nao{background:#f1f1f1;color:#666;border-color:#999}
+.carrossel{position:relative;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:none}
+.carrossel::-webkit-scrollbar{display:none}
+.carrossel button{flex:0 0 78%;scroll-snap-align:center;border:0;background:none;padding:0;cursor:zoom-in}
+.pg{position:relative;background:#fff;border:2px solid var(--pt);border-radius:4px;box-shadow:4px 4px 0 var(--pt);aspect-ratio:210/297;overflow:hidden}
+.pg img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pg .falta{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;font-weight:600;color:#555;padding:10px;background:repeating-linear-gradient(45deg,#f4f4f4 0 8px,#fafafa 8px 16px)}
+.carrossel .rot{display:block;font-size:12.5px;font-weight:600;margin-top:8px;text-align:center}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.nav button{width:44px;height:44px;border-radius:50%;border:2px solid var(--pt);background:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:2px 2px 0 var(--pt)}
+.nav button svg{width:20px}
+.pontos{display:flex;gap:6px}
+.pontos i{width:9px;height:9px;border-radius:50%;background:#ccc;border:1.5px solid var(--pt)}
+.pontos i.on{background:var(--vm)}
+.total{display:flex;align-items:baseline;justify-content:center;gap:10px;margin-top:22px;font-weight:600}
+.total b{font-family:Anton;font-weight:400;font-size:48px;color:var(--vm);-webkit-text-stroke:2px var(--pt);paint-order:stroke fill}
+
+/* zoom */
+dialog{border:3px solid var(--pt);border-radius:10px;padding:0;max-width:94vw;max-height:92vh;background:#fff;box-shadow:var(--s)}
+dialog::backdrop{background:rgba(20,20,20,.8)}
+dialog img{max-height:84vh;width:auto;margin:0 auto}
+dialog form{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-top:2px solid var(--pt);font-size:13px;font-weight:600}
+dialog button{font:800 14px Poppins;border:2px solid var(--pt);border-radius:999px;background:var(--am);padding:8px 16px;cursor:pointer;min-height:44px}
+
+/* ===== BENEFÍCIOS ===== */
+.benef{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.benef .folha{padding:16px 14px 14px}
+.benef svg{width:38px;height:38px;margin-bottom:8px}
+.benef b{display:block;font-size:16px;line-height:1.25;margin-bottom:4px}
+.benef p{font-size:13.5px}
+.benef .folha:nth-child(odd){transform:rotate(-1deg)} .benef .folha:nth-child(even){transform:rotate(1deg)}
+
+/* ===== CALCULADORA ===== */
+.calc{padding:22px 18px}
+.calc label{display:flex;justify-content:space-between;font-weight:600;margin-bottom:8px}
+.calc output{font-family:Anton;font-size:22px}
+input[type=range]{width:100%;accent-color:var(--vm);height:44px}
+.troca{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--pt);border-radius:999px;overflow:hidden;margin:6px 0 18px}
+.troca button{font:600 15px Poppins;border:0;background:#fff;padding:10px;min-height:44px;cursor:pointer}
+.troca button[aria-pressed=true]{background:var(--pt);color:var(--am)}
+.resultado{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.resultado div{border:2px solid var(--pt);border-radius:12px;padding:12px;text-align:center;background:var(--papel)}
+.resultado b{display:block;font-family:Anton;font-weight:400;font-size:clamp(28px,8vw,40px);white-space:nowrap;line-height:1;color:var(--vm)}
+.resultado span{font-size:13px;font-weight:600}
+.calc .mini{margin-top:12px}
+
+/* ===== PLANOS (ingressos) ===== */
+.dobro{display:flex;align-items:center;gap:12px;background:var(--pt);color:#fff;border-radius:16px;padding:14px 16px;margin-bottom:30px;transform:rotate(-1deg)}
+.dobro b{font-family:Anton;font-weight:400;font-size:36px;color:var(--am);line-height:1;flex:none}
+.dobro span{font-weight:600;font-size:15px}
+.planos{display:grid;gap:30px}
+.ing{position:relative;background:#fff;border:3px solid var(--pt);border-radius:20px;box-shadow:var(--s)}
+.ing.top{background:#FFFBEA;box-shadow:0 0 0 2px var(--vm),0 10px 26px rgba(235,45,45,.15)!important}
+.ing-cab{padding:26px 20px 16px;text-align:center}
+.ing .etq{position:absolute;top:-17px;left:50%;transform:translateX(-50%) rotate(-2.5deg);white-space:nowrap;margin:0}
+.ing h3{font-size:34px}
+.ing .ativ{font-weight:800;color:var(--az);font-size:17px}
+.preco{display:flex;justify-content:center;align-items:flex-start;gap:4px;margin:12px 0 0;font-family:Anton}
+.preco small{font-size:26px;margin-top:10px}
+.preco b{font-weight:400;font-size:76px;line-height:.95}
+.unico{font-size:13px;font-weight:600;opacity:.75}
+.picote{position:relative;height:0;border-top:3px dashed var(--pt);margin:0 18px}
+.picote::before,.picote::after{content:"";position:absolute;top:-16px;width:28px;height:28px;border-radius:50%;background:var(--am);border:3px solid var(--pt)}
+.picote::before{left:-35px;clip-path:inset(0 0 0 50%)} .picote::after{right:-35px;clip-path:inset(0 50% 0 0)}
+.ing ul{list-style:none;padding:14px 20px 6px;margin:0;font-size:14.5px}
+.ing li{display:flex;gap:8px;align-items:center;line-height:1.3;padding:6px 0;border-bottom:1px dashed rgba(0,0,0,.14)}
+.ing li:last-child{border-bottom:0}
+.ing li b{margin-left:auto;font-weight:800;font-variant-numeric:tabular-nums}
+.ing li.x b{font-weight:600}
+.ing li::before{content:"";flex:none;width:16px;height:16px;margin-top:1px;border-radius:50%;background:var(--vd) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.ing li.x{color:#888;text-decoration:line-through}
+.ing li.x::before{background:#cfcfcf url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 5l6 6M11 5l-6 6' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.ing-pe{padding:12px 18px 22px}
+.ing-pe .mini{text-align:center;margin-top:12px}
+.comp{width:100%;border-collapse:collapse;font-size:14px;margin-top:34px;background:#fff;border:3px solid var(--pt);border-radius:12px;overflow:hidden}
+.comp th,.comp td{padding:9px 8px;border-bottom:1px solid #e5e5e5;text-align:center}
+.comp td:first-child,.comp th:first-child{text-align:left}
+.comp thead th{background:var(--pt);color:#fff;font-weight:600}
+.comp tfoot th{background:var(--am)}
+.s{color:var(--vd);font-weight:800}.x{color:var(--vm);font-weight:800}
+
+/* ===== EXTRAS ===== */
+.bump{padding:18px 16px;margin-bottom:26px}
+.bump-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.bump h3{font-size:28px}
+.bump .preco-b{flex:none;font-family:Anton;font-size:24px;background:var(--am);border:2px solid var(--pt);border-radius:10px;padding:2px 10px;transform:rotate(3deg)}
+.bump p{font-size:15px;margin:6px 0 12px}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tres .pg:nth-child(1){transform:rotate(-2deg)} .tres .pg:nth-child(3){transform:rotate(2deg)}
+.tesoura{display:flex;gap:10px;align-items:center;margin-top:14px;background:#fff1f1;border:2px dashed var(--vm);border-radius:10px;padding:10px 12px;font-size:14px;font-weight:600}
+.tesoura svg{flex:none;width:26px}
+
+/* ===== PARA QUEM ===== */
+.quem{display:grid;gap:18px}
+.quem .folha{padding:18px}
+.quem h3{font-size:24px;margin-bottom:8px}
+.quem ul{list-style:none;display:grid;gap:8px;font-size:15px}
+.quem li{padding-left:26px;position:relative}
+.quem li::before{position:absolute;left:0;top:0;font-weight:800}
+.quem .sim li::before{content:"✓";color:var(--vd)} .quem .nao li::before{content:"✗";color:var(--vm)}
+
+/* ===== AVISO + GARANTIA ===== */
+.aviso{background:var(--az);color:#fff;border:3px solid var(--pt);border-radius:18px;padding:22px 20px;box-shadow:var(--s);display:grid;grid-template-columns:54px 1fr;gap:14px;align-items:center;margin-bottom:22px}
+.aviso svg{width:54px}
+.aviso h3{font-size:26px;margin-bottom:4px}
+.garantia{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;padding:18px}
+.carimbo{width:104px;height:104px;border-radius:50%;border:4px double var(--vd);color:var(--vd);display:grid;place-items:center;text-align:center;font-family:Anton;transform:rotate(-12deg);background:#fff}
+.carimbo b{font-weight:400;font-size:42px;line-height:.8;display:block}
+.carimbo small{font-size:12px;letter-spacing:.5px}
+.garantia h3{font-size:26px}
+.garantia p{font-size:14.5px}
+
+/* ===== FAQ ===== */
+details{color:var(--pt);background:#fff;border:3px solid var(--pt);border-radius:14px;margin-bottom:12px;box-shadow:3px 3px 0 var(--am)}
+summary{cursor:pointer;font-weight:800;padding:15px 52px 15px 16px;list-style:none;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:14px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;background:var(--am) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 3v10M3 8h10' stroke='%23141414' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat;border:2px solid var(--pt);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 16px 16px;font-size:15px}
+
+/* ===== FINAL ===== */
+.final{text-align:center}
+.final h2{font-size:clamp(36px,10vw,54px)}
+.final .btn{margin-top:14px}
+footer{background:var(--pt);color:#bbb;font-size:13px;text-align:center;padding:30px 18px 120px}
+footer b{color:#fff}
+
+/* barra fixa */
+.fixa{position:fixed;left:0;right:0;bottom:0;padding:18px 12px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(255,210,63,0),rgba(255,210,63,.97) 40%);transform:translateY(130%);transition:transform .35s cubic-bezier(.2,.9,.3,1.15);z-index:50;pointer-events:none}
+.fixa.on{transform:none;pointer-events:auto}
+.fixa .btn{max-width:540px;margin:0 auto;min-height:60px}
+.fixa .btn b{font-size:22px}
+
+@media (min-width:760px){
+  .benef{grid-template-columns:repeat(4,1fr)}
+  .carrossel button{flex-basis:46%}
+}
+
+/* ===== VERSÃO SÉRIA (sobrepõe o estilo anterior) ===== */
+:root{--s:0 6px 20px rgba(20,20,20,.08);--borda:1px solid #e6e1d3;--am-suave:#FFF6D6}
+body{background:#FFFCF4}
+.raios,.amarelo{background:var(--am-suave)}
+.topo.raios{background:linear-gradient(180deg,var(--am) 0,var(--am) 62%,var(--am-suave) 100%)}
+.caderno{background:#fff}
+.caderno::before{display:none}
+.folha,.ing,.bump,.painel,#painel{border:var(--borda)!important;border-radius:14px;box-shadow:var(--s)!important}
+.fita{display:none}
+.selo{border:1px solid rgba(20,20,20,.18);box-shadow:none;font-weight:600;background:rgba(255,255,255,.75)}
+.etq{transform:none;box-shadow:none;border:0;border-radius:999px;font-size:13px;font-weight:700;padding:5px 12px}
+.etq.br{background:var(--pt);color:#fff}
+.gancho{transform:none;font-weight:700}
+h1,h2,h3{letter-spacing:0}
+.topo h1{text-transform:none;font-size:clamp(40px,11vw,62px);line-height:1.05}
+.topo h1 .n{-webkit-text-stroke:0;text-shadow:none;font-size:1.35em;line-height:1}
+.fala{transform:none;box-shadow:var(--s);border:var(--borda);font-size:clamp(28px,8vw,38px)}
+.fala::after{border-top-color:#e6e1d3}
+.passos .bola{box-shadow:none;border-width:2px}
+.passos::before{border-left:2px dotted #c9c2ad}
+.pilha{box-shadow:0 4px 12px rgba(0,0,0,.12);border-width:1px}
+.pilha.e{transform:rotate(-6deg)} .pilha.d{transform:rotate(6deg)}
+.saida{border-width:1px;box-shadow:0 8px 18px rgba(0,0,0,.15)}
+.imp-corpo{box-shadow:0 8px 18px rgba(0,0,0,.25);border-width:0}
+.ing .picote,.picote{opacity:.6}
+
+/* botões: lisos, sem brilho, sem contorno grosso */
+.btn{background:var(--vd);border:0;border-radius:12px;min-height:60px;padding:13px 52px 13px 20px;
+  box-shadow:0 2px 0 rgba(0,0,0,.18),0 8px 18px rgba(30,170,90,.28);transition:background .15s,transform .1s,box-shadow .15s}
+.btn::before{display:none}
+.btn b{font-family:Poppins,system-ui,sans-serif;font-weight:700;font-size:18px;letter-spacing:0;text-shadow:none;line-height:1.25}
+.btn small{font-size:13px;font-weight:500;opacity:.9}
+.btn i{width:auto;height:auto;margin-top:-11px;background:none;border:0;right:20px}
+.btn i svg{width:22px;height:22px;stroke:#fff!important;color:#fff}
+.btn i svg *{stroke:#fff;stroke-width:2.4}
+.btn:hover{background:#19964f}
+.btn:active{transform:translateY(1px);box-shadow:0 1px 0 rgba(0,0,0,.18),0 4px 10px rgba(30,170,90,.25)}
+.btn.vm{background:var(--vm);box-shadow:0 2px 0 rgba(0,0,0,.18),0 8px 18px rgba(235,45,45,.25)}
+.btn.vm:hover{background:#d42424}
+.btn.az{background:var(--az);box-shadow:0 2px 0 rgba(0,0,0,.18),0 8px 18px rgba(40,110,220,.25)}
+.btn.az:hover{background:#1f5fc4}
+.fixa{background:linear-gradient(180deg,rgba(255,252,244,0),rgba(255,252,244,.97) 40%)}
+.fixa .btn b{font-size:17px}
+.aba{border:1px solid #d8d2c2}
+.aba[aria-selected=true]{box-shadow:none;color:#fff}
+.qtd{transform:none;box-shadow:none;border:0}
+.pg{border:1px solid #d8d2c2;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.dobro{transform:none}
+.dor p strong{background:none;color:var(--vm)}
+
+/* ===== TOPO NOVO (escuro, botão na 1ª tela) ===== */
+.topo{background:radial-gradient(120% 70% at 50% 0%,#2a2a2a 0,var(--pt) 60%);color:#fff;padding:18px 0 34px}
+.topo .marca{margin-bottom:16px}
+.topo .marca span{color:#fff}
+.topo .selo{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25)}
+.topo .gancho{background:var(--am);color:var(--pt);font-size:14px;padding:6px 14px;margin:0}
+.topo h1{font-size:clamp(34px,9.6vw,54px);margin:12px 0 10px;line-height:1.04;color:#fff}
+.topo h1 .n{display:inline;font-size:1.3em;color:var(--am);line-height:1}
+.topo .sub{font-size:15.5px;line-height:1.5;color:#e9e9e9;margin-bottom:14px}
+.faixa{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.fx{aspect-ratio:210/297;max-height:150px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+.fx:nth-child(odd){transform:translateY(6px)}
+.fx img{width:100%;height:100%;object-fit:cover;object-position:top}
+.oferta{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.preco-topo{flex:none;line-height:1}
+.preco-topo small{display:block;font-size:12.5px;color:#cfcfcf;margin-bottom:2px}
+.preco-topo b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:40px;color:var(--am)}
+.conta-topo{font-size:14px;line-height:1.35;color:#e9e9e9;border-left:2px solid rgba(255,255,255,.2);padding-left:14px}
+.conta-topo strong{color:#fff}
+.btn-topo{min-height:64px;box-shadow:0 2px 0 rgba(0,0,0,.3),0 10px 30px rgba(30,170,90,.45)}
+.btn-topo b{font-size:20px}
+.confia{list-style:none;display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:13px;color:#d6d6d6}
+.confia li{display:flex;align-items:center;gap:6px}
+.confia svg{width:17px;height:17px;color:var(--am);flex:none}
+.cta-meio{padding:6px 0 40px}
+.cta-meio + section{padding-top:20px}
+@media (max-width:359px){.topo h1{font-size:31px}.preco-topo b{font-size:34px}.conta-topo{font-size:13px}}
+
+.topo .marca span{font-size:21px}
+.topo .marca .selo{font:600 12px Poppins,sans-serif;padding:5px 10px;white-space:nowrap}
+.total b{-webkit-text-stroke:0;color:var(--pt)}
+.nav button{border:1px solid #cfc8b6;box-shadow:none}
+</style>
+</head>
+<body>
+
+<!-- 1. TOPO -->
+<header class="topo">
+  <div class="w">
+    <div class="marca"><span>Férias de <em>Papel</em></span><span class="selo">Arquivo digital em PDF</span></div>
+    <p class="gancho">Antes de entregar o celular de novo…</p>
+    <h1><span class="n">+3.000</span> atividades prontas para imprimir nas férias</h1>
+    <p class="sub">Labirinto, matemática, caça-palavras, sudoku e mais 6 tipos, para crianças de 4 a 9 anos. Preto e branco, com gabarito nos tipos que têm resposta certa. Chega no seu e-mail logo após a compra.</p>
+    <div class="faixa" aria-label="Páginas reais do produto">
+      <div class="fx" data-img="01-Labirintos-p2"></div><div class="fx" data-img="03-Matematica-p2"></div><div class="fx" data-img="02-Caca-palavras-p2"></div><div class="fx" data-img="07-Sudoku-infantil-p2"></div>
+    </div>
+    <div class="oferta">
+      <div class="preco-topo"><small>a partir de</small><b>R$ <span data-preco="basico">15,90</span></b></div>
+      <p class="conta-topo">No Completo, sai por <strong>menos de 1 centavo</strong> cada atividade.</p>
+    </div>
+    <a href="#planos" class="btn btn-topo"><b>Quero as atividades</b><small>Pagamento único, PDF no e-mail na hora</small><i><svg viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>
+    <ul class="confia">
+      <li><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg>Garantia de 7 dias</li>
+      <li><svg viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 9V6h8v3M8 16h8" fill="none" stroke="currentColor" stroke-width="2"/></svg>Imprime quantas vezes quiser</li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Nada pelo correio: é PDF</li>
+    </ul>
+  </div>
+</header>
+
+<!-- 2. A DOR -->
+<section class="caderno dor">
+  <div class="w">
+    <div class="fala">“Tô entediado…”</div>
+    <p>As férias são longas, e <strong>ainda tem janeiro inteirinho</strong> pela frente.</p>
+    <p>Você precisa trabalhar, cozinhar e cuidar da casa, enquanto a criança pede atenção o tempo todo.</p>
+    <p>Aí o celular vira babá. Não é falta de vontade sua: <strong>é falta de coisa pronta pra entregar.</strong></p>
+  </div>
+</section>
+
+<!-- 3. A SOLUÇÃO -->
+<section class="amarelo">
+  <div class="w">
+    <span class="etq az">A solução</span>
+    <h2>É só imprimir e entregar</h2>
+    <p class="lead">Atividades prontas, separadas por tipo. Você imprime a folha e a criança se diverte no papel.</p>
+    <ol class="passos">
+      <li><span class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.4a1.5 1.5 0 0 0 1.5 1.1h8.8a1.5 1.5 0 0 0 1.5-1.2L21 8H6.2"/></svg></span><div><b>Você escolhe o plano</b><span>Pagamento seguro, pelo celular mesmo.</span></div></li>
+      <li><span class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><b>Recebe no e-mail</b><span>O link chega logo após a compra aprovada.</span></div></li>
+      <li><span class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg></span><div><b>Imprime</b><span>Em casa ou na gráfica, só as folhas do dia.</span></div></li>
+      <li><span class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><div><b>Entrega para a criança</b><span>Lápis na mão e pronto.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 4. O QUE TEM DENTRO (explorador) -->
+<section id="dentro" class="raios">
+  <div class="w">
+    <span class="etq">Toque e veja por dentro</span>
+    <h2>O que tem dentro</h2>
+    <p class="lead">São 10 tipos de atividade. Toque em cada um e arraste para o lado para folhear páginas de verdade.</p>
+    <div class="abas" role="tablist" aria-label="Tipos de atividade" id="abas"></div>
+    <div class="folha painel" role="tabpanel" id="painel">
+      <span class="fita"></span>
+      <div class="painel-top"><h3 id="pNome"></h3><div class="qtd"><b id="pQtd"></b><small>atividades</small></div></div>
+      <p id="pDesc"></p>
+      <div class="noplano" id="pPlano"></div>
+      <div class="carrossel" id="carrossel"></div>
+      <div class="nav"><button type="button" id="ant" aria-label="Página anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="pontos" id="pontos"></div><button type="button" id="prox" aria-label="Próxima página"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+    </div>
+    <p class="total">Total no plano completo: <b>3.020</b></p>
+  </div>
+</section>
+
+<dialog id="zoom"><img id="zoomImg" alt=""><form method="dialog"><span id="zoomTxt"></span><button>Fechar</button></form></dialog>
+
+<!-- 5. BENEFÍCIOS -->
+<div class="cta-meio"><div class="w"><a href="#planos" class="btn"><b>Quero essas atividades</b><small>Ver os 2 planos, a partir de R$ <span data-preco="basico">15,90</span></small><i><svg viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></div></div>
+<section>
+  <div class="w">
+    <h2>Pensado para a vida real</h2>
+    <p class="lead">Do jeito que funciona numa casa com impressora comum e criança com pressa.</p>
+    <div class="benef">
+      <div class="folha"><svg viewBox="0 0 40 40" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5c6 8 10 13 10 18a10 10 0 0 1-20 0c0-5 4-10 10-18z" fill="#141414"/></svg><b>Preto e branco</b><p>Economiza tinta colorida. Feito para a impressora de casa.</p></div>
+      <div class="folha"><svg viewBox="0 0 40 40" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20a12 12 0 0 1 21-8l3-3v9h-9l3.5-3.5A8 8 0 0 0 12 20"/><path d="M32 20a12 12 0 0 1-21 8l-3 3v-9h9l-3.5 3.5A8 8 0 0 0 28 20"/></svg><b>Imprime de novo</b><p>Quantas vezes quiser, para irmãos e primos (uso familiar).</p></div>
+      <div class="folha"><svg viewBox="0 0 40 40" fill="none" stroke="#1EAA5A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="5" width="26" height="30" rx="3" stroke="#141414" stroke-width="2.4"/><path d="M13 20l5 5 9-10"/></svg><b>Com gabarito</b><p>Nos PDFs com resposta certa. Caligrafia e Desenho espelho não precisam.</p></div>
+      <div class="folha"><svg viewBox="0 0 40 40" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h12l3 4h15v17H5z"/><path d="M5 12V8h10l3 4"/></svg><b>Separado por tipo</b><p>Um PDF para cada tipo. Labirintos em fácil, médio e difícil.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. A CONTA -->
+<div class="cta-meio"><div class="w"><a href="#planos" class="btn"><b>Quero as atividades</b><small>Pagamento único, sem mensalidade</small><i><svg viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></div></div>
+<section class="preto">
+  <div class="w">
+    <span class="etq br">Faça a conta</span>
+    <h2>Quanto rende nas férias?</h2>
+    <p class="lead" style="color:#ddd">Mexa nos dias e veja quantas atividades dá por dia. A conta é só para ter ideia do volume; cada família usa no seu ritmo.</p>
+    <div class="folha calc" style="color:var(--pt)">
+      <div class="troca" role="group" aria-label="Plano"><button type="button" data-plano="completo" aria-pressed="true">Completo</button><button type="button" data-plano="basico" aria-pressed="false">Básico</button></div>
+      <label for="dias">Dias de férias em casa <output id="diasOut">31</output></label>
+      <input type="range" id="dias" min="7" max="60" value="31">
+      <div class="resultado">
+        <div><b id="porDia">97</b><span>atividades por dia</span></div>
+        <div><b id="porAtiv">R$ 0,008</b><span>por atividade</span></div>
+      </div>
+      <p class="mini" id="contaTxt">3.020 atividades ÷ 31 dias de janeiro ≈ 97 por dia.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7. PLANOS -->
+<section id="planos" class="amarelo">
+  <div class="w">
+    <h2 style="text-align:center">Escolha seu plano</h2>
+    <div class="dobro"><b id="dif">+R$ 7</b><span>Por só esse valor a mais, o Completo traz o dobro de atividades: 3.020 em vez de 1.500.</span></div>
+    <div class="planos">
+      <div class="ing top">
+        <span class="etq">Mais escolhido</span>
+        <div class="ing-cab"><h3>Plano Completo</h3><p class="ativ">3.020 atividades em 10 PDFs</p>
+          <div class="preco"><small>R$</small><b data-preco="completo">22,90</b></div><p class="unico">pagamento único</p></div>
+        <div class="picote"></div>
+        <ul id="listaCompleto"></ul>
+        <div class="ing-pe"><a class="btn" data-checkout="completo" href="#CHECKOUT_CAKTO_COMPLETO"><b>Quero o Completo</b><small>Recebo os 10 PDFs no e-mail</small><i><svg viewBox="0 0 24 24"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></div>
+      </div>
+      <div class="ing">
+        <div class="ing-cab"><h3>Plano Básico</h3><p class="ativ">1.500 atividades em 4 PDFs</p>
+          <div class="preco"><small>R$</small><b data-preco="basico">15,90</b></div><p class="unico">pagamento único</p></div>
+        <div class="picote"></div>
+        <ul id="listaBasico"></ul>
+        <div class="ing-pe"><a class="btn az" data-checkout="basico" href="#CHECKOUT_CAKTO_BASICO"><b>Quero o Básico</b><small>Recebo os 4 PDFs no e-mail</small><i><svg viewBox="0 0 24 24"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></div>
+      </div>
+    </div>
+    <table class="comp">
+      <thead><tr><th>O que vem</th><th>Básico</th><th>Completo</th></tr></thead>
+      <tbody id="tabela"></tbody>
+      <tfoot><tr><th>Total</th><th>1.500</th><th>3.020</th></tr></tfoot>
+    </table>
+    <p class="mini" style="text-align:center;margin-top:12px">Os dois planos: PDF A4 preto e branco e garantia de 7 dias.</p>
+  </div>
+</section>
+
+<!-- 8. EXTRAS -->
+<section class="caderno">
+  <div class="w" style="padding-left:44px">
+    <span class="etq vd">Opcional</span>
+    <h2>Extras opcionais no checkout</h2>
+    <p class="lead">Na hora de pagar, você pode adicionar estes packs se quiser. Eles são vendidos à parte e <b>não estão inclusos</b> nos planos.</p>
+    <div class="folha bump"><span class="fita"></span>
+      <div class="bump-top"><h3>Pack de Colorir</h3><span class="preco-b">+R$ <span data-preco="bumpColorir">9,90</span></span></div>
+      <p><b>250 páginas:</b> 160 mandalas e 90 padrões para colorir.</p>
+      <div class="tres" data-previa="BONUS-A-Pack-de-Colorir"></div>
+    </div>
+    <div class="folha bump"><span class="fita"></span>
+      <div class="bump-top"><h3>Pack Recortar e Montar</h3><span class="preco-b">+R$ <span data-preco="bumpRecortar">9,90</span></span></div>
+      <p><b>180 atividades:</b> 70 linhas de recorte, 40 formas, 40 quebra-cabeças e 30 dobraduras (cubo, pirâmide e prisma).</p>
+      <div class="tres" data-previa="BONUS-B-Pack-Recortar-e-Montar"></div>
+      <div class="tesoura"><svg viewBox="0 0 24 24" fill="none" stroke="#EB2D2D" stroke-width="2.2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></svg>Use tesoura sem ponta, sempre com um adulto por perto.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. PARA QUEM É -->
+<section class="raios">
+  <div class="w">
+    <h2>É para você?</h2>
+    <div class="quem">
+      <div class="folha sim"><h3>É para quem…</h3><ul>
+        <li>tem criança de 4 a 9 anos em casa (filho, neto ou sobrinho);</li>
+        <li>quer atividade pronta para imprimir e entregar;</li>
+        <li>tem impressora em casa ou uma gráfica perto.</li></ul></div>
+      <div class="folha nao"><h3>Não é para quem…</h3><ul>
+        <li>quer receber um produto físico em casa;</li>
+        <li>quer só atividades coloridas (aqui é tudo preto e branco);</li>
+        <li>não tem como imprimir.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 e 11. AVISO + GARANTIA -->
+<section>
+  <div class="w">
+    <div class="aviso">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="36" height="28" rx="4"/><path d="m6 14 18 12 18-12"/></svg>
+      <div><h3>Produto digital</h3><p>Você recebe arquivos PDF por e-mail para imprimir em casa ou na gráfica. <b>Nada é enviado pelo correio.</b></p></div>
+    </div>
+    <div class="folha garantia">
+      <div class="carimbo"><div><b>7</b><small>dias de garantia</small></div></div>
+      <div><h3>Garantia de 7 dias</h3><p>Não gostou? Peça o reembolso em até 7 dias após a compra. É o direito de arrependimento do Código de Defesa do Consumidor para compras online.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. FAQ -->
+<section class="preto">
+  <div class="w">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>É físico? Vai chegar pelo correio?</summary><p>Não. É um produto digital: arquivos PDF enviados por e-mail. Você imprime em casa ou na gráfica.</p></details>
+    <details><summary>Gasta muita tinta?</summary><p>Todas as páginas são em preto e branco, pensadas para impressora de casa. Para economizar ainda mais, use o modo rascunho ou econômico da impressora.</p></details>
+    <details><summary>Para que idade é?</summary><p>Para crianças de 4 a 9 anos. O material não é separado por idade: cada tipo tem atividades mais fáceis e mais difíceis, e você escolhe as que combinam com a criança.</p></details>
+    <details><summary>Posso imprimir mais de uma vez?</summary><p>Sim. Pode imprimir quantas vezes quiser, para uso da sua família, inclusive para os irmãos. Só não pode revender.</p></details>
+    <details><summary>Como eu recebo?</summary><p>Logo após a compra aprovada, chega um e-mail com o link para baixar os PDFs. Confira também a caixa de spam e a aba Promoções.</p></details>
+    <details><summary>Funciona no celular?</summary><p>Você pode comprar, baixar e mandar imprimir pelo celular. As atividades são feitas para o papel, então o ideal é imprimir.</p></details>
+    <details><summary>Qual a diferença entre os planos?</summary><p>O Básico tem 4 tipos de atividade (1.500 no total). O Completo tem os 10 tipos (3.020 no total). Por R$ 7 a mais, você leva o dobro.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso respondendo o e-mail da compra.</p></details>
+  </div>
+</section>
+
+<!-- 13. ÚLTIMO CHAMADO -->
+<section class="raios final">
+  <div class="w">
+    <h2>Criança longe da tela, e você com um pouquinho de paz</h2>
+    <p class="lead" style="margin:0 auto 10px">+3.000 atividades. É só imprimir e entregar.</p>
+    <a class="btn" data-checkout="completo" href="#CHECKOUT_CAKTO_COMPLETO"><b>Completo por R$ <span data-preco="completo">22,90</span></b><small>3.020 atividades, pagamento único</small><i><svg viewBox="0 0 24 24"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>
+    <a class="btn az" data-checkout="basico" href="#CHECKOUT_CAKTO_BASICO"><b>Básico por R$ <span data-preco="basico">15,90</span></b><small>1.500 atividades, pagamento único</small><i><svg viewBox="0 0 24 24"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>
+    <p class="mini" style="margin-top:14px">Produto digital (PDF) com garantia de 7 dias.</p>
+  </div>
+</section>
+
+<!-- 14. RODAPÉ -->
+<footer>
+  <p><b>Férias de Papel</b>. Produto digital para uso familiar. Proibida a revenda ou distribuição.</p>
+  <!-- CNPJ_AQUI e CONTATO_AQUI: coloque aqui, ex.: <p style="margin-top:8px">CNPJ: 00.000.000/0000-00. Contato: email@seudominio.com</p> -->
+  <p style="margin-top:8px">Dúvidas e reembolso: responda o e-mail da compra.</p>
+</footer>
+
+<div class="fixa" id="fixa" role="region" aria-label="Comprar"><a href="#planos" class="btn" tabindex="-1"><b>Quero as atividades</b><small>Planos a partir de R$ <span data-preco="basico">15,90</span>, PDF na hora</small><i><svg viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></div>
+
+<script>
+{
+const TIPOS = [
+  {a:"01-Labirintos",n:"Labirintos",q:600,b:true,d:"Fácil, médio e difícil. Entra pela seta de cima e sai pela de baixo."},
+  {a:"02-Caca-palavras",n:"Caça-palavras",q:400,b:true,d:"10 temas. No nível difícil, tem palavra na diagonal."},
+  {a:"03-Matematica",n:"Matemática",q:520,b:false,d:"Soma, subtração, tabuada e divisão exata."},
+  {a:"04-Caligrafia",n:"Caligrafia",q:300,b:true,d:"Letras, números de 0 a 20, sílabas e palavras para cobrir o pontilhado."},
+  {a:"05-Logica-sequencias",n:"Lógica e sequências",q:300,b:false,d:"Descobrir o padrão e desenhar a figura que vem depois."},
+  {a:"06-Ligue-os-pontos",n:"Ligue os pontos",q:180,b:false,d:"Ligar os números em ordem e descobrir a forma que aparece."},
+  {a:"07-Sudoku-infantil",n:"Sudoku infantil",q:300,b:false,d:"Grades 4x4 e 6x6, sem repetir número na linha, coluna ou bloco."},
+  {a:"08-Conte-e-escreva",n:"Conte e escreva",q:200,b:true,d:"Contar as figuras de cada quadro e escrever o número."},
+  {a:"09-Desenho-espelho",n:"Desenho espelho",q:160,b:false,d:"Pintar os quadradinhos do outro lado para completar o desenho."},
+  {a:"10-Jogos-em-familia",n:"Jogos em família",q:60,b:false,d:"Jogo da velha, pontinhos e outros para jogar junto."}
+];
+const $=id=>document.getElementById(id);
+const fmt=v=>v.toFixed(2).replace(".",",");
+const src=k=>(window.IMGS&&IMGS[k])||("https://cdn.jsdelivr.net/gh/joaoalmeida15000000-hash/Minha-Loja@a627849ac1a8f85e54d56f6948d4117914c7b160/ferias-oferta/pagina/img/previas/"+k+".webp");
+function pagina(k,alt){
+  const d=document.createElement("div");d.className="pg";
+  const i=new Image();i.loading="lazy";i.decoding="async";i.width=210;i.height=297;i.alt=alt||"Página real do produto";i.src=src(k);
+  i.onerror=()=>{i.remove();d.insertAdjacentHTML("beforeend",'<div class="falta">Prévia em breve</div>')};
+  d.appendChild(i);return d;
+}
+// pilhas da impressora
+document.querySelectorAll("[data-img]").forEach(el=>{const p=pagina(el.dataset.img);el.appendChild(p.firstChild||p)});
+
+// impressora: imprime páginas reais em sequência
+const fila=["01-Labirintos-p2","02-Caca-palavras-p2","03-Matematica-p2","04-Caligrafia-p2","05-Logica-sequencias-p2","06-Ligue-os-pontos-p2","08-Conte-e-escreva-p2","09-Desenho-espelho-p2"];
+const nomes=["Labirinto","Caça-palavras","Matemática","Caligrafia","Lógica","Ligue os pontos","Conte e escreva","Desenho espelho"];
+const saida=$("saida"),saidaImg=$("saidaImg"),leg=$("legendaImp");const temImp=!!saida;
+const calmo=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let fi=0;
+function imprimir(){
+  saidaImg.src=src(fila[fi]);leg.textContent="Página real: "+nomes[fi];
+  saida.classList.remove("imprimindo");void saida.offsetWidth;saida.classList.add("imprimindo");
+  fi=(fi+1)%fila.length;
+}
+if(temImp){imprimir(); if(!calmo) setInterval(imprimir,3600);}
+
+// explorador
+const abas=$("abas"),car=$("carrossel"),pts=$("pontos");
+function abrir(ix,foco){
+  const t=TIPOS[ix];
+  abas.querySelectorAll(".aba").forEach((b,j)=>{b.setAttribute("aria-selected",j===ix);b.tabIndex=j===ix?0:-1});
+  $("pNome").textContent=t.n;$("pQtd").textContent=t.q.toLocaleString("pt-BR");$("pDesc").textContent=t.d;
+  $("pPlano").innerHTML=`<span class="sim">No Completo</span><span class="${t.b?"sim":"nao"}">${t.b?"No Básico também":"Não vem no Básico"}</span>`;
+  car.innerHTML="";pts.innerHTML="";
+  [["p2","Primeira página"],["p3","Segunda página"],["meio","Página do meio do PDF"]].forEach(([s,r])=>{
+    const k=t.a+"-"+s,b=document.createElement("button");b.type="button";b.setAttribute("aria-label","Ampliar "+r+" de "+t.n);
+    b.appendChild(pagina(k,t.n+": "+r));b.insertAdjacentHTML("beforeend",`<span class="rot">${r}</span>`);
+    b.onclick=()=>{const im=b.querySelector("img");if(!im)return;$("zoomImg").src=im.src;$("zoomImg").alt=im.alt;$("zoomTxt").textContent=t.n+": "+r;$("zoom").showModal()};
+    car.appendChild(b);pts.insertAdjacentHTML("beforeend","<i></i>");
+  });
+  car.scrollTo({left:0});marcar();
+  if(foco) abas.children[ix].focus();
+  const a=abas.children[ix];abas.scrollTo({left:a.offsetLeft-(abas.clientWidth-a.offsetWidth)/2,behavior:calmo?"auto":"smooth"});
+}
+function atual(){const w=car.firstElementChild?car.firstElementChild.offsetWidth+12:1;return Math.round(car.scrollLeft/w)}
+function marcar(){[...pts.children].forEach((p,j)=>p.classList.toggle("on",j===atual()))}
+function ir(d){const n=Math.max(0,Math.min(car.children.length-1,atual()+d)),c=car.children[n];car.scrollTo({left:c.offsetLeft-(car.clientWidth-c.offsetWidth)/2,behavior:calmo?"auto":"smooth"})}
+car.addEventListener("scroll",marcar,{passive:true});
+$("ant").onclick=()=>ir(-1);$("prox").onclick=()=>ir(1);
+car.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")ir(-1);if(e.key==="ArrowRight")ir(1)});
+TIPOS.forEach((t,ix)=>{const b=document.createElement("button");b.type="button";b.className="aba";b.role="tab";b.textContent=t.n;b.onclick=()=>abrir(ix);abas.appendChild(b)});
+abas.addEventListener("keydown",e=>{const ix=[...abas.children].findIndex(b=>b.getAttribute("aria-selected")==="true");if(e.key==="ArrowRight")abrir((ix+1)%TIPOS.length,true);if(e.key==="ArrowLeft")abrir((ix+TIPOS.length-1)%TIPOS.length,true)});
+abrir(0);
+
+// listas dos planos e tabela
+$("listaCompleto").innerHTML=TIPOS.map(t=>`<li>${t.n}<b>${t.q.toLocaleString("pt-BR")}</b></li>`).join("");
+$("listaBasico").innerHTML=[...TIPOS.filter(t=>t.b),...TIPOS.filter(t=>!t.b)].map(t=>`<li class="${t.b?"":"x"}">${t.n}<b>${t.b?t.q.toLocaleString("pt-BR"):"não vem"}</b></li>`).join("");
+$("tabela").innerHTML=[...TIPOS.filter(t=>t.b),...TIPOS.filter(t=>!t.b)].map(t=>`<tr><td>${t.n} (${t.q})</td><td class="${t.b?"s":"x"}">${t.b?"✓":"✗"}</td><td class="s">✓</td></tr>`).join("");
+
+// extras
+document.querySelectorAll("[data-previa]").forEach(el=>["p2","meio","p4"].forEach(s=>el.appendChild(pagina(el.dataset.previa+"-"+s))));
+
+// preços
+document.querySelectorAll("[data-preco]").forEach(el=>el.textContent=fmt(PRECOS[el.dataset.preco]));
+$("dif").textContent="+R$ "+fmt(PRECOS.completo-PRECOS.basico).replace(",00","");
+
+// calculadora
+const TOT={completo:3020,basico:1500};let plano="completo";
+function calc(){
+  const d=+$("dias").value;$("diasOut").textContent=d;
+  $("porDia").textContent=Math.round(TOT[plano]/d);
+  $("porAtiv").textContent="R$ "+(PRECOS[plano]/TOT[plano]).toFixed(3).replace(".",",");
+  $("contaTxt").textContent=`${TOT[plano].toLocaleString("pt-BR")} atividades ÷ ${d} dias ≈ ${Math.round(TOT[plano]/d)} por dia. No ${plano==="completo"?"Completo":"Básico"}, menos de 1 centavo por atividade.`;
+}
+$("dias").addEventListener("input",calc);
+document.querySelectorAll(".troca button").forEach(b=>b.onclick=()=>{plano=b.dataset.plano;document.querySelectorAll(".troca button").forEach(x=>x.setAttribute("aria-pressed",x===b));calc()});
+calc();
+
+// links do checkout + repasse das UTMs
+const qs=new URLSearchParams(location.search);
+document.querySelectorAll("[data-checkout]").forEach(a=>{
+  let url=LINKS[a.dataset.checkout];
+  if(/^https?:/.test(url)&&[...qs].length){const u=new URL(url);qs.forEach((v,k)=>{if(/^(utm_|fbclid|src|sck)/.test(k))u.searchParams.set(k,v)});url=u.toString()}
+  a.href=url;
+});
+
+// barra fixa
+const fixa=$("fixa");let vendoPlanos=false,vendoTopo=true;
+new IntersectionObserver(e=>{vendoPlanos=e[0].isIntersecting;att()}).observe($("planos"));
+const vistos=new Set();
+const obsBtn=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vistos.add(e.target):vistos.delete(e.target));vendoTopo=vistos.size>0;att()});
+document.querySelectorAll(".topo .btn,.cta-meio .btn,.final .btn").forEach(b=>obsBtn.observe(b));
+function att(){const on=!vendoTopo&&!vendoPlanos&&scrollY>400;fixa.classList.toggle("on",on);fixa.querySelector("a").tabIndex=on?0:-1}
+addEventListener("scroll",att,{passive:true});
+}
+</script>
+</body>
+</html>
